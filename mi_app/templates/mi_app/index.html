@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio - Mi Proyecto Django{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto text-center">
+        <h2>Bienvenido</h2>
+        <p class="lead">Este es un proyecto Django de ejemplo que demuestra:</p>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">DRY</h5>
+                        <p class="card-text">Principio Don't Repeat Yourself aplicado con herencia de plantillas.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">MTV</h5>
+                        <p class="card-text">Patrón Model-Template-View de Django correctamente implementado.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Formularios</h5>
+                        <p class="card-text">Formularios con validación del lado del backend.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="{% url 'contacto' %}" class="btn btn-primary mt-3">Ir al formulario de contacto</a>
+    </div>
+</div>
+{% endblock %}

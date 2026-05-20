@@ -1,0 +1,24 @@
+
+{% extends "base.html" %}
+
+{% block title %}Acerca de - Mi Proyecto Django{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h2>Acerca de</h2>
+        <p>Este es un proyecto Django de ejemplo creado para aprender 
+        sobre herencia de plantillas, el patrón MTV y formularios 
+        con validación backend.</p>
+        <p>Tecnologías utilizadas:</p>
+        <ul>
+            <li>Django 6</li>
+            <li>SQLite3</li>
+            <li>Bootstrap 5</li>
+        </ul>
+        <a href="{% url 'index' %}" class="btn btn-primary">
+            Volver al inicio
+        </a>
+    </div>
+</div>
+{% endblock %}
